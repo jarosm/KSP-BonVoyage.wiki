@@ -5,7 +5,9 @@
 1. Right click on BonVoyage icon or module (or rover cab, if you use some) and open BV window.
 ![](https://i.imgur.com/68assdz.png)
 1. Click "Pick on map", "Current target" or "Current waypoint" to select target coordinates or enter the coordinates manually.
+![](https://i.imgur.com/rsG8oOI.png)
 1. Click to "Set" to start computing a path to the target.
+![](https://i.imgur.com/HGlDopY.png)
 1. Path finding may take some time, be patient.
 1. If path will not be found in ten seconds, it will stop. Try some closer point.
 1. **Click "GO!"**
