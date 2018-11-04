@@ -1,3 +1,4 @@
+![](https://i.imgur.com/DOoesoj.png?1)
 ### **How it works:**
 1. Rover must be landed.
 1. It has to have Bon Voyage Controller aboard. Controller is in the Control tab or part of some rover cabs ([Malemute](https://forum.kerbalspaceprogram.com/index.php?/topic/139668-13-the-malemute-rover-020/), [Karibou](https://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/), [Buffalo](https://forum.kerbalspaceprogram.com/index.php?/topic/122617-141-buffalo-nasa-inspired-modular-space-exploration-vehicle/) and [FUR](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-13x14x-feline-utility-rovers-v128-10october-2018/)).
@@ -6,7 +7,8 @@
 1. Rover will move with varying speed depending on number of wheel motors online, power production and crew
 1. Rover can be solar powered or have alternative power source (RTGs, Nuclear Reactors, Fission Reactors, Antimatter Reactors etc.).
 1. If rover cannot move without a solar power, then it will idle until the Sun is 0 degrees above the horizon. 
- 
+
+![](https://i.imgur.com/bSDdLTV.png)
 ### **There are few things to note:**
 1. Pilots, USI Scouts and crew members with Autopilot skill can increase average speed dramatically
 1. Low on power? Your rover will be slower
