@@ -1,1 +1,1 @@
-## Settings
+![Settings](https://imgur.com/XcAFADI)
