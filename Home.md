@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/DOoesoj.png?1)
 ### **How it works:**
 1. Rover must be landed.
-1. It has to have Bon Voyage Controller aboard. Controller is in the Control tab or part of some rover cabs ([Malemute](https://forum.kerbalspaceprogram.com/index.php?/topic/139668-13-the-malemute-rover-020/), [Karibou](https://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/), [Buffalo](https://forum.kerbalspaceprogram.com/index.php?/topic/122617-141-buffalo-nasa-inspired-modular-space-exploration-vehicle/) and [FUR](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-13x14x-feline-utility-rovers-v128-10october-2018/)).
+1. It has to have Bon Voyage Controller aboard. Controller is in the Control tab or part of some rover cabs ([Malemute](https://forum.kerbalspaceprogram.com/index.php?/topic/139668-13-the-malemute-rover-020/), [Karibou](https://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/), [Buffalo](https://forum.kerbalspaceprogram.com/index.php?/topic/122617-141-buffalo-nasa-inspired-modular-space-exploration-vehicle/), [Bison](https://forum.kerbalspaceprogram.com/index.php?/topic/150702-15x-heisenberg-airships-part-pack/) and [FUR](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-13x14x-feline-utility-rovers-v128-10october-2018/)).
 1. At least three rover wheels must be intact, operable and in contact with the ground.
 1. To start moving, your power production must be at least 35% of wheels max consumption.
 1. Rover will move with varying speed depending on number of wheel motors online, power production and crew
