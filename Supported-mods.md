@@ -1,0 +1,17 @@
+### **Fully supported mods:**
+* Kopernicus
+  * Solar panels are working even around other stars
+* Umbra Space Industries
+  * Reactors and MKS Power Pack are supported
+  * Karibou and Malemute rovers have integrated Bon Voyage controller
+* Wild Blue Industries
+  * Reactors are supported
+  * Buffalo and Bison rovers have integrated Bon Voyage controller
+* Near Future
+  * Reactors and solar panels are supported
+* KSP Interstellar Extended
+  * Generators are supported
+
+### **Partialy supported mods:**
+* Kerbalism
+  * Only solar panels are supported
