@@ -1,7 +1,10 @@
-![Settings](https://i.imgur.com/XcAFADI.png)
+![Settings](https://i.imgur.com/nRJfc63.png)
 
 ### Automatic dewarp
 When rover arrives to a destination and Automatic dewarp toggle is on, then time warp will be stopped.
+
+### Disable rotation
+Disable rotation of a rover perpendicularly to the terrain after arriving to a target and during a ride.
 
 ### Style of dialog windows
 You can choose between two styles of the Bon Voyage windows. KSP skin or Unity 'Smoke' skin.
