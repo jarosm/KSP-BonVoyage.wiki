@@ -11,6 +11,8 @@
   * Reactors and solar panels are supported
 * KSP Interstellar Extended
   * Generators are supported
+* RemoteTech
+  * Unmanned vessels must have a working connection to issue commands
 
 ### **Partialy supported mods:**
 * Kerbalism
