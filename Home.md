@@ -14,4 +14,5 @@
 1. Pilots, USI Scouts and crew members with Autopilot skill can increase average speed dramatically
 1. Low on power? Your rover will be slower
 1. Night rides of manned rovers are slower
-1. Unmanned rovers are very slow 
+1. Unmanned rovers are very slow
+1. Batteries can be used during a night, if there is enough solar power to recharge them. Up to 50% of the total capacity of all enabled batteries will be used.
