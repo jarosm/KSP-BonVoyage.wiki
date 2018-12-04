@@ -6,7 +6,7 @@
 ![](https://i.imgur.com/68assdz.png)
 1. Unmanned rover must have an active connection to set a target or issue the GO command if you are using the CommNet or RemoteTech.
 1. Click "Pick on map", "Current target" or "Current waypoint" to select target coordinates or enter the coordinates manually.
-![](https://i.imgur.com/rsG8oOI.png)
+![](https://i.imgur.com/7mH108q.png)
 1. Click "Set" to start computing a path to the target.    
 ![](https://i.imgur.com/HGlDopY.png)
 1. Path finding may take some time, be patient.
