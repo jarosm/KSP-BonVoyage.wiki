@@ -5,7 +5,7 @@
 1. Select the proper autopilot type (land or naval) from the PAW menu Bon Voyage Controller. Default is Land autopilot.
 
 ![](https://i.imgur.com/58Ahrun.png)
-1. Right click on BonVoyage icon or module (or rover cab, if you use some) and open BV window. This window is different for each type of autopilot.
+6. Right click on BonVoyage icon or module (or rover cab, if you use some) and open BV window. This window is different for each type of autopilot.
 
 ![](https://i.imgur.com/7mH108q.png)![](https://i.imgur.com/Xibic72.png)
 1. Unmanned rover or ship must have an active connection to set a target or issue the GO command if you are using the CommNet or RemoteTech.
