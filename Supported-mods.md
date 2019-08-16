@@ -16,7 +16,3 @@
   * Unmanned vessels must have a working connection to issue commands
 * Feline Utility Rovers
   * Electric engines are supported
-
-### **Partialy supported mods:**
-* Kerbalism
-  * Only solar panels are supported
