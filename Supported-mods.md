@@ -4,6 +4,7 @@
 * Umbra Space Industries
   * Reactors and MKS Power Pack are supported
   * Karibou and Malemute rovers have integrated Bon Voyage controller
+  * Otter submarine engines from Exploration pack
 * Wild Blue Industries
   * Reactors are supported
   * Buffalo and Bison rovers have integrated Bon Voyage controller
@@ -13,6 +14,8 @@
   * Generators are supported
 * RemoteTech
   * Unmanned vessels must have a working connection to issue commands
+* Feline Utility Rovers
+  * Electric engines are supported
 
 ### **Partialy supported mods:**
 * Kerbalism
