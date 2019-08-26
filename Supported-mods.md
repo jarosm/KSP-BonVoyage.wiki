@@ -19,3 +19,5 @@
   * Unmanned vessels must have a working connection to issue commands
 * Feline Utility Rovers
   * Electric engines are supported
+* Community Tech Tree
+  * The last part update is added to the Artifical Intelligence tech node
