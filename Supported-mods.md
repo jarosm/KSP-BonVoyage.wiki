@@ -21,3 +21,5 @@
   * Electric engines are supported
 * Community Tech Tree
   * The last part update is added to the Artifical Intelligence tech node
+* Kerbalism
+  * EC consumption is managed by Kerbalism
