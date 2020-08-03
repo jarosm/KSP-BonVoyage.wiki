@@ -6,6 +6,9 @@ When a rover or a ship arrives to a destination and Automatic dewarp toggle is o
 ### Disable rotation
 Disable rotation of a rover or a ship perpendicularly to the terrain after arriving to a target and during a ride. Default value is off. This means, that BV will try to rotate your vessel the right side up.
 
+### Show biome
+Show or hide biome info in the map view when selecting a target.
+
 ### Style of dialog windows
 You can choose between two styles of the Bon Voyage windows. KSP skin or Unity 'Smoke' skin.
 
