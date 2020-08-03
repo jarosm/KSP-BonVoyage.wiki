@@ -2,6 +2,7 @@
 * Kerbal Foundries
   * All wheels and tracks are supported
   * Wheels based on KSPWheel module are supported. If not, send me a message.
+    * Critter Crawler
 * Kopernicus
   * Solar panels are working even around other stars
 * Umbra Space Industries
