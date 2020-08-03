@@ -1,4 +1,4 @@
-![Settings](https://i.imgur.com/nRJfc63.png)
+![Settings](https://i.imgur.com/4PByNqm.png)
 
 ### Automatic dewarp
 When a rover or a ship arrives to a destination and Automatic dewarp toggle is on, then time warp will be stopped.
