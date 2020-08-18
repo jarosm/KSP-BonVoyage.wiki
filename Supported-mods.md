@@ -15,7 +15,7 @@
 * Near Future
   * Reactors and solar panels are supported
 * KSP Interstellar Extended
-  * Generators are supported
+  * Generators and solar panels are supported
 * RemoteTech
   * Unmanned vessels must have a working connection to issue commands
 * Feline Utility Rovers
