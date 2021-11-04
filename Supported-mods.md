@@ -15,6 +15,7 @@
   * Buffalo and Bison rovers have integrated Bon Voyage controller
 * Near Future
   * Reactors and solar panels are supported
+  * Combination of NFE (fission reactors) + System Heat is supported
 * KSP Interstellar Extended
   * Generators and solar panels are supported
 * RemoteTech
