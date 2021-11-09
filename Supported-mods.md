@@ -1,4 +1,4 @@
-### **Fully supported mods:**
+### **Fully supported mods**
 * Kerbal Foundries
   * All wheels and tracks are supported
   * Wheels based on KSPWheel module are supported. If not, send me a message.
